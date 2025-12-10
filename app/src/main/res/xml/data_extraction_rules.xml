@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Include overlay configuration and user preferences -->
+        <include domain="sharedpref" path="perf_monitor_prefs.xml"/>
+    </cloud-backup>
+    <device-transfer>
+        <!-- Include overlay configuration and user preferences -->
+        <include domain="sharedpref" path="perf_monitor_prefs.xml"/>
+    </device-transfer>
+</data-extraction-rules>

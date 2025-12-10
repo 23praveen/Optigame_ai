@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Performance Monitor</string>
+    <string name="service_channel_name">Performance Monitoring Service</string>
+    <string name="service_channel_description">Monitors device performance and displays overlay</string>
+    <string name="notification_title">Performance Monitor</string>
+    <string name="notification_text">Monitoring device performance</string>
+    <string name="start_monitoring">Start Monitoring</string>
+    <string name="stop_monitoring">Stop Monitoring</string>
+    <string name="overlay_permission_required">Overlay permission required</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="current_metrics">Current Performance Metrics</string>
+    <string name="recommendations">Performance Recommendations</string>
+    <string name="overlay_config">Overlay Configuration</string>
+    <string name="demo_mode">Demo Mode</string>
+    <string name="start_demo">Start Demo</string>
+    <string name="stop_demo">Stop Demo</string>
+    <string name="enable_overlay">Enable Overlay</string>
+    <string name="opacity">Opacity</string>
+    <string name="auto_hide">Auto Hide</string>
+    <string name="updated">Updated</string>
+    <string name="demo_metrics_description">Test the overlay with simulated performance metrics</string>
+    <string name="performance_monitoring">Performance Monitoring</string>
+    <string name="active">Active</string>
+    <string name="inactive">Inactive</string>
+    <string name="ping_test">Ping Test</string>
+    <string name="vpn_status">VPN Status</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="warning">Warning</string>
+    <string name="close">Close</string>
+    <string name="monitor_heart">Monitor</string>
+    <string name="perf_monitor">Perf Monitor</string>
+    <string name="live_metrics">Live Metrics</string>
+    <string name="demo_mode_label">Demo Mode</string>
+</resources>
