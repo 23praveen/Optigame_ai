@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VPN Foundation</string>
+    <string name="vpn_screen_title">VPN</string>
+    <string name="vpn_screen_subtitle">Select a server and connect</string>
+    <string name="connect_button">Connect</string>
+    <string name="disconnect_button">Disconnect</string>
+    <string name="connecting">Connecting...</string>
+    <string name="disconnecting">Disconnecting...</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="latency_ms">%dms</string>
+    <string name="server_location">%s</string>
+    <string name="measuring_latency">Measuring...</string>
+    <string name="subscription_required">Upgrade to Premium</string>
+    <string name="subscription_required_message">VPN is only available for premium members</string>
+    <string name="error_connecting">Failed to connect</string>
+    <string name="error_generic">Something went wrong</string>
+</resources>

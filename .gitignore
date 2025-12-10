@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+gradlew
+gradlew.bat
+
+# Android
+.idea/
+*.iml
+*.apk
+*.aar
+local.properties
+*.swp
+
+# IDE
+.vscode/
+*.class
+*.log
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+.junit/
