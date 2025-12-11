@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+build/
+gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/
+
+# Local properties
+local.properties
+
+# Lint
+lint-results.xml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Compose metrics
+compose_metrics/
+compose_reports/
