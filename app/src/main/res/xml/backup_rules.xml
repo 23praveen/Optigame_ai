@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+   Sample backup rules file; uncomment and customize as needed.
+   See https://developer.android.com/guide/topics/data/autobackup
+   for details about the backup scheme.
+    -->
+    <include domain="sharedpref" path="." />
+    <exclude domain="sharedpref" path="device_preferences.xml" />
+</full-backup-content>
