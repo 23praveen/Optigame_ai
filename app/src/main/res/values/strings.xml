@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bootstrap</string>
+    <string name="home_title">Android Bootstrap</string>
+    <string name="welcome_message_placeholder">Loading message…</string>
+    <string name="refresh_message">Refresh message</string>
+    <string name="schedule_work">Schedule background sync</string>
+    <string name="work_scheduled">Background sync ready</string>
+    <string name="model_insight_label">Model insight</string>
+    <string name="last_updated">Last updated %1$s</string>
+</resources>
